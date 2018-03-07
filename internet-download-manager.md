@@ -1,0 +1,7 @@
+Internet Download Manager full indir, web üzerinde yer tüm sesli ve görsel içerikleri yüksek bir hızda indirmenize olanak sağlayan en iyi programlar listesinde bence ilk on da yerini alır. Api gibi bir sistemle çalışmadığı için direk web sitelerinden video kaynaklarını bularak indirmeyi sağlıyor. Böylelikle erişim gibi bir problemi olmuyor.
+
+YouTube, Vimeo, Dailymotion gibi ünlü siteleri bırakın, adını duymadığınız sitelerden bile indirebilirsiniz çünkü siteye göre değil sisteme göre çalışan muhteşem bir algoritması var. Web sitelerini ziyaret ederek kaynak kodundan videoları veya sesleri bularak katılımsız indir meye olanak sağlıyor. 
+
+Lisans sorunu olmadan web sitemiz üzerinden bu yazılımı tam yani full sürümünü ücretsiz olarak indirip, kullanabilirsiniz. 64 veya 32 bit sistemlerde serial key olmaksızın ömür boyu tam bir şekilde keyfinizce kullanabilirsiniz. Ayrıca indirme bittikten sonra ki seçenekleri olması da çok iyi. Yani bir dosya bilgisayarınıza indikten sonra isterseniz bilgisayarınızı kapatma komutu verebilirsiniz. Böylelikle AKK nin olmadığı saatlerde bilgisayarınıcı gece açık bırakıp yatabilirsiniz. 
+
+[idm full indir](https://indir.ninja/programlar/internet-download-manager-6-30-build-7-son-surum-full-indir/)
